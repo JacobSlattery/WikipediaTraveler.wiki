@@ -1,5 +1,3 @@
-# Welcome to Wikipedia Traveler
-
 ## Installation:
 When you download the repo, the first thing you will want to do is unzip the files and replace the .zip files with the .txt files that are extracted. The program is currently hardcoded to use those names, but can also be swapped for the "test*" version attached as well. 
 
